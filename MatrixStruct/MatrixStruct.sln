@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34024.191
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MatrixStruct", "MatrixStruct\MatrixStruct.csproj", "{23558C82-B49F-4A62-9CAA-7EA22BBC35C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MatrixStruct.UnitTests", "MatrixStruct.UnitTests\MatrixStruct.UnitTests.csproj", "{426DE1A4-3288-47B1-969A-5844BE5B346B}"
+	ProjectSection(ProjectDependencies) = postProject
+		{23558C82-B49F-4A62-9CAA-7EA22BBC35C7} = {23558C82-B49F-4A62-9CAA-7EA22BBC35C7}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{23558C82-B49F-4A62-9CAA-7EA22BBC35C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23558C82-B49F-4A62-9CAA-7EA22BBC35C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23558C82-B49F-4A62-9CAA-7EA22BBC35C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23558C82-B49F-4A62-9CAA-7EA22BBC35C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{426DE1A4-3288-47B1-969A-5844BE5B346B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{426DE1A4-3288-47B1-969A-5844BE5B346B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{426DE1A4-3288-47B1-969A-5844BE5B346B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{426DE1A4-3288-47B1-969A-5844BE5B346B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A0E44E5E-30B1-4452-8D38-5C1803A0B59C}
+	EndGlobalSection
+EndGlobal
